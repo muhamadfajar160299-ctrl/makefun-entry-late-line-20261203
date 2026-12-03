@@ -10,7 +10,7 @@ from pathlib import Path
 
 EXCUSE = (
     "Sorry I'm late \u2014 my alarm went off, I hit snooze, "
-    "and my bed made me a counteroffer I couldn't refuse."
+    "and my bed made me an offer I couldn't refuse."
 )
 
 
